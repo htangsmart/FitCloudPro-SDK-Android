@@ -1,5 +1,12 @@
 # [Wiki](https://github.com/htangsmart/FitCloudPro-SDK-Android/wiki)
 
+# v3.0.3.1（2026-11-30）
+
+1. ADD: `FcConfigFeature.getHRVDays()` returns HRV baseline days from ability limit `0x32` (default 14)
+2. ADD: BLE socket forward after connect so the device can proxy network over GATT (no new app API)
+3. FIX: A truncated dial-space `0x02/0x53` component list no longer drops the whole space result
+4. FIX: Fix some bugs
+
 # v3.0.2.9（2026-11-13）
 
 1. ADD: Add `FcRealtimeLogFeature.observeLog(types)` realtime log channel (`isSupport`). Raw bytes are emitted while subscribed; the SDK does not save files (use `RealtimeLogFileWriter`). Includes `FcRealtimeLogType.DUMP_INFO`
