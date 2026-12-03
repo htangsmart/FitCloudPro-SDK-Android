@@ -56,6 +56,8 @@ espresso-core = "3.5.1"
 robolectric = "4.9"
 mockito = "4.9.0"
 mockk = "1.12.5"
+# 与根工程 gradle/libs.versions.toml 保持一致。sample 单独作为 Gradle 根工程编 sdk-fitcloud 时需要这个别名。
+artillery-pay = "leadingSmart_1.0.56"
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "android-gradle" }
@@ -146,3 +148,4 @@ robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectr
 mockito-core = { module = "org.mockito:mockito-core", version.ref = "mockito" }
 mockito-inline = { module = "org.mockito:mockito-inline", version.ref = "mockito" }
 mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
+artillery-pay = { module = "com.artillery.pay:paycertification", version.ref = "artillery-pay" }
